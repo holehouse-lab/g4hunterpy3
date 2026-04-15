@@ -17,7 +17,7 @@ Setting Up a Development Environment
 
    .. code-block:: bash
 
-       git clone https://github.com/<your-username>/g4hunterpy3.git
+       git clone https://github.com/holehouse-lab/g4hunterpy3.git
        cd g4hunterpy3
 
 2. **Create a conda environment** for development:
