@@ -1,7 +1,19 @@
-API Documentation
-=================
+API Reference
+=============
 
-.. autosummary::
-   :toctree: autosummary
+Core Module
+-----------
 
-   g4hunterpy3.canvas
+.. automodule:: g4hunterpy3.core
+   :members:
+   :undoc-members:
+   :show-inheritance:
+
+
+Plotting Module
+---------------
+
+.. automodule:: g4hunterpy3.plotting
+   :members:
+   :undoc-members:
+   :show-inheritance:

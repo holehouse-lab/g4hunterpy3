@@ -50,6 +50,19 @@ Welcome to g4hunterpy3's documentation!
 
       
 
+    .. grid-item-card::  The Algorithm
+      :margin: 0 3 0 0
+      
+      How G4Hunter scoring works.
+
+      .. button-link:: ./algorithm.html
+         :color: primary
+         :outline:
+         :expand:
+
+         To the Algorithm Guide
+
+
     .. grid-item-card::  Developer Guide
       :margin: 0 3 0 0
       
@@ -69,6 +82,7 @@ Welcome to g4hunterpy3's documentation!
    :titlesonly:
 
    getting_started
+   algorithm
    user_guide
    api
    developer_guide
