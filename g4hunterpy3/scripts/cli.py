@@ -99,7 +99,7 @@ def main() -> int:
 
     args.add_argument("-i", "--input", required=True, help="Input FASTA file")
     args.add_argument("-o", "--output", required=True, help="Output directory")
-    args.add_argument("-w", "--window", type=int, default=25, help="Window size (k)")
+    args.add_argument("-w", "--window", type=int, default=25, help="Window size (k) (default: 25)")
     args.add_argument("--info", action="store_true", help="Print information about the sequnces being analyzed and exit")
     
     args.add_argument(
@@ -107,7 +107,7 @@ def main() -> int:
         "--score",
         type=float,
         default=1.2,
-        help="Absolute score threshold for calling hits. If windows score below this they are not considered")
+        help="Absolute score threshold for calling hits. If windows score below this they are not considered (default: 1.2)")
 
     args.add_argument(
         "--simple-plot",
@@ -130,13 +130,13 @@ def main() -> int:
         "--complex-plot-nbins",
         type=int,
         default=1000,
-        help="Number of bins for the complex plot. Note that 1000 bins is approriate for a large genome, but ")
+        help="Number of bins for the complex plot. Note that 1000 bins is appropriate for a large genome (default: 1000)")
     
     args.add_argument(
         "--complex-plot-percentile",
         type=int,
         default=95,
-        help="Percentile to use for y-axis limit in complex plot")
+        help="Percentile to use for y-axis limit in complex plot (default: 95)")
 
     args.add_argument(
         "--highlight-regions",

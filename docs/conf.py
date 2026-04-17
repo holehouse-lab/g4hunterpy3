@@ -28,12 +28,9 @@ copyright = ("2025, Alex Holehouse. Project structure based on the "
 author = 'Alex Holehouse'
 
 # The short X.Y version
-try:
-    version = g4hunterpy3.__version__
-except AttributeError:
-    version = 'unknown'
+version = ''
 # The full version, including alpha/beta/rc tags
-release = version
+release = ''
 
 
 # -- General configuration ---------------------------------------------------
